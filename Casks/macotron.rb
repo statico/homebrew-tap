@@ -1,6 +1,6 @@
 cask "macotron" do
-  version "1.0.13"
-  sha256 "6ab9b181f98f898dc3a49b10cbf45075c66cfeb54a7c14b4fd2dab0ea9a703a1"
+  version "1.0.14"
+  sha256 "f114a361837eee07d8c3d180d1b43cb07b48ab5bc405cccc407026a44bae1ba0"
 
   url "https://github.com/statico/macotron/releases/download/v#{version}/Macotron-#{version}.dmg"
   name "Macotron"
