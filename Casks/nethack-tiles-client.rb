@@ -1,6 +1,6 @@
 cask "nethack-tiles-client" do
-  version "0.2.3"
-  sha256 "f9c7649fc9c6a11cf3337e8e9f75af06837b56c278358005710f282e09130b0e"
+  version "0.2.4"
+  sha256 "762c4c8855d3a82b8c99a8324f583e39067cde7ceafc1f5fb4966e6945da4f5f"
 
   url "https://github.com/statico/nethack-tiles-client/releases/download/v#{version}/NetHack.Tiles.Client_#{version}_universal.dmg"
   name "NetHack Tiles Client"
