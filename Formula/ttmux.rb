@@ -3,28 +3,28 @@
 class Ttmux < Formula
   desc "Modern multiplexer alternative with tiling and free-floating panes"
   homepage "https://github.com/statico/ttmux"
-  version "1.4.0"
+  version "1.4.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/statico/ttmux/releases/download/v1.4.0/ttmux-aarch64-apple-darwin.tar.gz"
-      sha256 "d007835db1dbbc03f4274d94bce3915721e58fa95c5e207c07e1a783a064536c"
+      url "https://github.com/statico/ttmux/releases/download/v1.4.1/ttmux-aarch64-apple-darwin.tar.gz"
+      sha256 "d147cd4bb3760d1f0b835cdc1f1795b059250747914a6149e9af9e4c867509f3"
     end
     on_intel do
-      url "https://github.com/statico/ttmux/releases/download/v1.4.0/ttmux-x86_64-apple-darwin.tar.gz"
-      sha256 "cff716dc4b87c6f0d38f5880c30a2e7934872fff91165541daa37cf611130444"
+      url "https://github.com/statico/ttmux/releases/download/v1.4.1/ttmux-x86_64-apple-darwin.tar.gz"
+      sha256 "d69b83d5c30860afefa26e822a04accc5302aa63ad4bb66d81f42ec95927cecb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/statico/ttmux/releases/download/v1.4.0/ttmux-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5b4de86e1615ea65d4997be9a9e326bd42a399ad5e0b9feaf0d76fa80d5baf85"
+      url "https://github.com/statico/ttmux/releases/download/v1.4.1/ttmux-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0ec150db34563b8d18f9b9d380fe4a1f9938b0b4435240849d8b2a7a1bdd7a88"
     end
     on_intel do
-      url "https://github.com/statico/ttmux/releases/download/v1.4.0/ttmux-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2ee395ab2c0d7ffb1833827b20cac628cd84cc7d6fecb35a7242b6d0e964ebad"
+      url "https://github.com/statico/ttmux/releases/download/v1.4.1/ttmux-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "23baf94d2d5e8997340b1fdaa1a830eaade145c02cf13f6b48ab9a4ea7fc3a79"
     end
   end
 
